@@ -1,16 +1,16 @@
 ItemID,ItemName,Category,ForecastMonth,ForecastedQuantity,Method
-P005,USB Cable,Accessories,5,774.57,Linear Trend Forecasting
-P002,Mouse,Accessories,5,561.14,Linear Trend Forecasting
-P003,Keyboard,Accessories,5,349.14,Linear Trend Forecasting
-P006,Headphones,Electronics,5,280.00,Linear Trend Forecasting
-P001,Laptop,Electronics,5,174.95,Linear Trend Forecasting
-P004,Monitor,Electronics,5,105.00,Linear Trend Forecasting
-P008,Printer,Electronics,5,80.00,Linear Trend Forecasting
-P007,Webcam,Electronics,5,34.90,Linear Trend Forecasting
+P005,USB Cable,Accessories,12,772.57,Linear Trend Forecasting
+P002,Mouse,Accessories,12,753.14,Linear Trend Forecasting
+P006,Headphones,Electronics,12,420.00,Linear Trend Forecasting
+P003,Keyboard,Accessories,12,415.14,Linear Trend Forecasting
+P001,Laptop,Electronics,12,271.95,Linear Trend Forecasting
+P004,Monitor,Electronics,12,140.00,Linear Trend Forecasting
+P008,Printer,Electronics,12,115.00,Linear Trend Forecasting
+P007,Webcam,Electronics,12,17.30,Linear Trend Forecasting
 
 ========== FORECAST SUMMARY ==========
 Total Products,8
-Total Forecasted Quantity,2360
-Products Below Threshold,5
-Alert Threshold,343
+Total Forecasted Quantity,2905
+Products Below Threshold,2
+Alert Threshold,121
 ======================================
